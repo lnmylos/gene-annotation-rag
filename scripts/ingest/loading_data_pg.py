@@ -10,12 +10,13 @@ load_dotenv()
 pg = (f"host=localhost port=5432 dbname={os.environ['POSTGRES_DB']} "
       f"user={os.environ['POSTGRES_USER']} password={os.environ['POSTGRES_PASSWORD']}")
 
+
 con = duckdb.connect()  # in-memory. Only bridge between both databases
 for ext in ("sqlite", "postgres"):
     con.install_extension(ext)
     con.load_extension(ext)
 
-###### TRANSFERING FILES FROM SQLite to DUCKDB ######
+###### TRANSFERING FILES FROM SQLite to Postgres ######
 
 # Attaching databases in memory
 con.execute("ATTACH 'data/abstracts.sqlite' AS src (TYPE sqlite)")
