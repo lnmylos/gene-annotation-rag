@@ -1,0 +1,25 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16   # Postgres 16 with pgvector preinstalled
+    restart: unless-stopped
+    shm_size: 128mb                 # shared memory, helps index builds
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "127.0.0.1:5432:5432"       # reachable only from your machine
+    volumes:
+      - pgdata:/var/lib/postgresql/data   # data survives restarts
+      - ./db/init:/docker-entrypoint-initdb.d  # SQL run on first start
+
+  adminer:
+    image: adminer
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - db
+
+volumes:
+  pgdata:
