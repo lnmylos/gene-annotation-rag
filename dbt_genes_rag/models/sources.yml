@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: abstracts
+      - name: genes_timelines
+      - name: gene2pubmed_metadata
+      - name: gene2pubmed_selected
