@@ -1,0 +1,47 @@
+version: 2
+models:
+  - name: analytics__consolidated
+    columns:
+      - name: tax_id
+        description: identity a specific group of organisms (a taxon). Human = 9606.
+        tests: [not_null]
+      - name: gene_id
+        description: a stable, unique integer assigned to a specific gene record in the NCBI Gene database.
+        tests: [not_null]
+      - name: symbol
+        description: unique abbreviation or code assigned to a gene record to identify it across databases and literature.
+        tests: [not_null]
+      - name: type_of_gene
+        description: type of coding regiong encoding the gene. protein coding, tRNA, rRNA, etc...
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['protein-coding', 'rRNA', 'tRNA', 'pseudo', 'ncRNA', 'scRNA', 'snoRNA', 'snRNA']
+      - name: pubmed_id
+        description: a unique number assigned by the National Library of Medicine (NLM) to each citation record in PubMed
+        tests:
+          - not_null
+      - name: title
+        description: article title
+        tests: [not_null]
+      - name: abstract
+        description: article abstract, summarizing the problem, objectives, principal methods and results.
+        tests:
+          - min_word_count:
+              arguments:
+                min_words: 50
+          - not_null
+      - name: source
+        description: publication magazine
+      - name: yr_publication
+        description: publication year
+        tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1930
+                max_value: 2026
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [gene_id, pubmed_id]
