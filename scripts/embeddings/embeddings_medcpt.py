@@ -34,6 +34,7 @@ rows = conn.execute("""
                       WHERE e.pubmed_id = c.pubmed_id::bigint)
     ORDER BY pmid
     LIMIT %s""", (LIMIT,)).fetchall()
+rows.sort(key=lambda r: len(r[1] or "") + len(r[2] or ""))
 print(f"{len(rows)} papers to embed")
 
 tok = AutoTokenizer.from_pretrained(MODEL)
