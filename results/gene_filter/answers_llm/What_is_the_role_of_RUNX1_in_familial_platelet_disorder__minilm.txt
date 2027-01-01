@@ -1,0 +1,17 @@
+Question: What is the role of RUNX1 in familial platelet disorder
+Model: minilm
+Gene filter: RUNX1
+
+ANSWER
+The abstracts suggest that RUNX1 plays a significant role in familial platelet disorder with a predisposition to acute myelogenous leukemia (FPD/AML). This disorder is caused by germline mutations in RUNX1 and is characterized by thrombocytopenia, a platelet function defect, and a predisposition to leukemia. The mechanisms underlying FPD/AML platelet dysfunction involve a decrease in platelet aggregation, defective αIIb β3 integrin activation, combined αδ storage pool deficiency, and a trend towards decreased platelet spreading. RUNX1 regulates diverse aspects of platelet biogenesis and function, including the transcription factor p45 NF-E2, RAB27B, and MYL9. [PMID 24606315, 18723428, 11830488, 28181366]
+
+PAPERS
+1. [PMID 24606315] (0.275) Mechanisms underlying platelet function defect in a pedigree with familial platelet disorder with a predisposition to acute myelogenous leukemia: potential role for candidate RUNX1 targets.
+2. [PMID 32208489] (0.290) RUNX1-mutated families show phenotype heterogeneity and a somatic mutation profile unique to germline predisposed AML.
+3. [PMID 18723428] (0.297) Five new pedigrees with inherited RUNX1 mutations causing familial platelet disorder with propensity to myeloid malignancy.
+4. [PMID 11830488] (0.300) In vitro analyses of known and novel RUNX1/AML1 mutations in dominant familial platelet disorder with predisposition to acute myelogenous leukemia: implications for mechanisms of pathogenesis.
+5. [PMID 28181366] (0.302) Molecular phenotype and bleeding risks of an inherited platelet disorder in a family with a RUNX1 frameshift mutation.
+
+CITATIONS
+Cited 4 of 5 retrieved papers
+Cited but not retrieved: none

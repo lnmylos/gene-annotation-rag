@@ -1,0 +1,23 @@
+Question: Does TET2 mutation affect overall survival in myelodysplastic syndromes?
+Model: medcpt
+Gene filter: TET2
+
+ANSWER
+Based on the provided abstracts, the research question about the effect of TET2 mutation on overall survival (OS) in myelodysplastic syndromes (MDS) is not consistently answered.
+
+In one study [PMID 28521175], TET2 mutations had no prognosis impact on OS of patients with MDS.
+
+In contrast, another study [PMID 19666869] found that TET2 mutations are an independent favorable prognostic factor in MDS.
+
+Therefore, the impact of TET2 mutations on overall survival in MDS remains controversial and further research may be needed to reach a definitive conclusion.
+
+PAPERS
+1. [PMID 28521175] (0.346) Prognostic significance of TET2 mutations in myelodysplastic syndromes: A meta-analysis.
+2. [PMID 19666869] (0.346) TET2 mutation is an independent favorable prognostic factor in myelodysplastic syndromes (MDSs).
+3. [PMID 34768283] (0.364) TET2 mutations as a part of DNA dioxygenase deficiency in myelodysplastic syndromes.
+4. [PMID 21494260] (0.366) Impact of TET2 mutations on response rate to azacitidine in myelodysplastic syndromes and low blast count acute myeloid leukemias.
+5. [PMID 31836856] (0.371) Clinical, molecular, and prognostic correlates of number, type, and functional localization of TET2 mutations in chronic myelomonocytic leukemia (CMML)-a study of 1084 patients.
+
+CITATIONS
+Cited 2 of 5 retrieved papers
+Cited but not retrieved: none

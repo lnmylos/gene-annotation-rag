@@ -1,0 +1,17 @@
+Question: What is the role of TET2 in myelodysplastic syndromes?
+Model: minilm
+Gene filter: TET2
+
+ANSWER
+TET2 plays a significant role in myelodysplastic syndromes (MDS) as it is the most frequently mutated gene in MDS [PMID 19483684]. These mutations occur early during disease evolution and are found in various lineages of differentiation [PMID 19483684]. However, the study [PMID 26984174] suggests that reduced TET2 transcript level is independent of TET2 mutation in patients with myeloid neoplasms, including MDS. The other abstracts do not directly address the role of TET2 in MDS prognosis.
+
+PAPERS
+1. [PMID 19483684] (0.286) Acquired mutations in TET2 are common in myelodysplastic syndromes.
+2. [PMID 30454965] (0.300) TET2 rs2454206, TET2 rs12498609 and ASXL1 rs3746609 single nucleotide polymorphisms in patients with myelodysplastic syndromes.
+3. [PMID 29795413] (0.311) Consequences of mutant TET2 on clonality and subclonal hierarchy.
+4. [PMID 26984174] (0.317) Low Ten-eleven-translocation 2 (TET2) transcript level is independent of TET2 mutation in patients with myeloid neoplasms.
+5. [PMID 20693430] (0.324) Next-generation sequencing of the TET2 gene in 355 MDS and CMML patients reveals low-abundance mutant clones with early origins, but indicates no definite prognostic value.
+
+CITATIONS
+Cited 2 of 5 retrieved papers
+Cited but not retrieved: none

@@ -1,0 +1,29 @@
+Question: Studies using CRISPR screens in DNMT3A-mutant AML
+Model: medcpt
+Gene filter: DNMT3A
+
+ANSWER
+The provided abstracts discuss studies using CRISPR screens in DNMT3A-mutant Acute Myeloid Leukemia (AML).
+
+1. [PMID 34429321] The study systematically investigated the methyltransferase activity and protein stability of DNMT3A mutations, revealing that 74% were loss-of-function mutations, and a regulated destruction mechanism of DNMT3A was discovered using a CRISPR screen.
+
+2. [PMID 27344947] This research reported that the DNMT3A mutational hotspot at Arg882 (DNMT3A(R882H)) cooperates with NRAS mutation to transform hematopoietic stem/progenitor cells and induce acute leukemia development.
+
+3. [PMID 35866897] The study identified two allosteric inhibitors of DNMT3A that bind and disrupt protein-protein interactions, inducing differentiation of myeloid leukemia cell lines, including cells with mutated DNMT3A R882.
+
+4. [PMID 21067377] This research identified DNMT3A mutations in 22.1% of patients with de novo AML, with the most common mutation affecting amino acid R882. DNMT3A mutations were associated with adverse outcomes in patients with an intermediate-risk cytogenetic profile or FLT3 mutations.
+
+5. [PMID 38600075] The study reported crystal structures of the DNMT3A methyltransferase domain, revealing a molecular basis for its oligomerization behavior distinct to DNMT3B, and the enhanced intermolecular contacts caused by the R882H or R882C mutation. The study also demonstrated that introducing DNMT3B-converting mutations inhibits the R882H-/R882C-triggered DNMT3A polymerization and enhances substrate access, thereby eliminating the dominant-negative effect of the DNMT3A R882 mutations in cells.
+
+These studies suggest that DNMT3A mutations, particularly at Arg882, play a significant role in the development of AML and may offer potential therapeutic avenues, such as allosteric inhibitors and functional suppression strategies.
+
+PAPERS
+1. [PMID 34429321] (0.362) Systematic Profiling of DNMT3A Variants Reveals Protein Instability Mediated by the DCAF8 E3 Ubiquitin Ligase Adaptor.
+2. [PMID 27344947] (0.400) Epigenetic Perturbations by Arg882-Mutated DNMT3A Potentiate Aberrant Stem Cell Gene-Expression Program and Acute Leukemia Development.
+3. [PMID 35866897] (0.401) First-in-Class Allosteric Inhibitors of DNMT3A Disrupt Protein-Protein Interactions and Induce Acute Myeloid Leukemia Cell Differentiation.
+4. [PMID 21067377] (0.401) DNMT3A mutations in acute myeloid leukemia.
+5. [PMID 38600075] (0.402) Structure-guided functional suppression of AML-associated DNMT3A hotspot mutations.
+
+CITATIONS
+Cited 5 of 5 retrieved papers
+Cited but not retrieved: none

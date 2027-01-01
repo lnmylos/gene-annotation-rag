@@ -1,0 +1,17 @@
+Question: What is the role of TET2 in myelodysplastic syndromes?
+Model: medcpt
+Gene filter: TET2
+
+ANSWER
+The TET2 gene is frequently mutated in myelodysplastic syndromes (MDS) [PMID 28521175, 22200996]. These mutations have no prognostic impact on overall survival of patients with MDS [PMID 28521175]. However, TET2 mutations lead to a decrease in DNA dioxygenase activity, which is crucial in MDS [PMID 34768283]. The decrease in TET2 expression is associated with lower 5-hmC levels, suggesting a role of DNA demethylation in MDS beyond TET2 mutations. Interestingly, TET3, another member of the TET oncogene family, is upregulated in MDS and inversely correlated with TET2 expression in wild-type cases [PMID 34768283]. The lack of compensation by TET3 (low TET3 expression) is associated with poor outcomes of TET2 mutant carriers [PMID 34768283].
+
+PAPERS
+1. [PMID 28521175] (0.327) Prognostic significance of TET2 mutations in myelodysplastic syndromes: A meta-analysis.
+2. [PMID 34768283] (0.338) TET2 mutations as a part of DNA dioxygenase deficiency in myelodysplastic syndromes.
+3. [PMID 22200996] (0.344) Role of TET2 mutations in myeloproliferative neoplasms.
+4. [PMID 29795413] (0.349) Consequences of mutant TET2 on clonality and subclonal hierarchy.
+5. [PMID 26980223] (0.350) Roles of IDH1/2 and TET2 mutations in myeloid disorders.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

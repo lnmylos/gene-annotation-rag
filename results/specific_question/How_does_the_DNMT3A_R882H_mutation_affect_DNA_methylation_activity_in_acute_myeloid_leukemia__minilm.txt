@@ -1,0 +1,19 @@
+Question: How does the DNMT3A R882H mutation affect DNA methylation activity in acute myeloid leukemia?
+Model: minilm
+Gene filter: DNMT3A
+
+ANSWER
+The DNMT3A R882H mutation, commonly observed in acute myeloid leukemia (AML), is associated with a roughly 40% reduction in overall DNA methylation activity [PMID 29518238]. This reduction may be due to changes in the flanking sequence preference of the mutant [PMID 29518238]. Additionally, the R882H mutation disrupts tetramerization and processive methylation [PMID 22722925]. However, the exact molecular mechanism and function of DNMT3A R882H mutations in leukemogenesis are still not fully understood [PMID 24283755].
+
+If more specific information about the effect of the DNMT3A R882H mutation on a particular gene or pathway is needed, additional research may be required.
+
+PAPERS
+1. [PMID 29518238] (0.149) The DNMT3A R882H mutant displays altered flanking sequence preferences.
+2. [PMID 22722925] (0.170) Mutations in DNA methyltransferase (DNMT3A) observed in acute myeloid leukemia patients disrupt processive methylation.
+3. [PMID 39097288] (0.172) [Research progress on DNMT3A gene expression in Acute myeloid leukemia].
+4. [PMID 24283755] (0.172) Acute myeloid leukemia with DNMT3A mutations.
+5. [PMID 38807916] (0.176) Effect of DNMT3A R882H Hot Spot Mutations on DDX43 Promoter Methylation in Acute Myeloid Leukemia.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

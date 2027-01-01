@@ -1,0 +1,17 @@
+Question: Does TET2 mutation affect overall survival in myelodysplastic syndromes?
+Model: minilm
+Gene filter: TET2
+
+ANSWER
+Based on the provided abstracts, TET2 mutation appears to be a favorable prognostic factor in myelodysplastic syndromes (MDS). In one study [PMID 19666869], TET2 mutations were found in 22.9% of MDS patients and were associated with a 5-year overall survival (OS) of 76.9% compared to 18.3% in unmutated patients (P = .005). In another study [PMID 19483684], TET2 was found to be the most frequently mutated gene in MDS. However, the abstracts do not provide information on the effect of TET2 mutation on overall survival in de novo acute myeloid leukemia (AML) achieving complete remission [PMID 20489055]. Therefore, the question about the effect of TET2 mutation on overall survival in MDS and de novo AML cannot be definitively answered based on the provided abstracts.
+
+PAPERS
+1. [PMID 19666869] (0.187) TET2 mutation is an independent favorable prognostic factor in myelodysplastic syndromes (MDSs).
+2. [PMID 20693430] (0.225) Next-generation sequencing of the TET2 gene in 355 MDS and CMML patients reveals low-abundance mutant clones with early origins, but indicates no definite prognostic value.
+3. [PMID 29795413] (0.229) Consequences of mutant TET2 on clonality and subclonal hierarchy.
+4. [PMID 20489055] (0.230) Incidence and prognostic value of TET2 alterations in de novo acute myeloid leukemia achieving complete remission.
+5. [PMID 19483684] (0.246) Acquired mutations in TET2 are common in myelodysplastic syndromes.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

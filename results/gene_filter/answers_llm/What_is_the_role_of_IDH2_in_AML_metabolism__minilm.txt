@@ -1,0 +1,17 @@
+Question: What is the role of IDH2 in AML metabolism
+Model: minilm
+Gene filter: IDH2
+
+ANSWER
+IDH2 plays a role in the metabolism of acute myeloid leukemia (AML) by encoding a mitochondrial metabolic enzyme that converts isocitrate to α-ketoglutarate (α-KG) and participates in the citric acid cycle for energy production [PMID 23226729]. Mutations in IDH2 have been identified in AML, and these mutations cause changes in genome structure and gene activity, culminating in an arrest of normal myeloid differentiation [PMID 32329690]. First-generation inhibitors of mutant IDH have entered clinical trials and have shown encouraging results in patients with IDH-mutant AML [PMID 26819452]. Targeting mutant IDH, either as monotherapy or in combination with other therapies, has opened new avenues of therapy for AML patients with IDH2 mutations [PMID 37462435].
+
+PAPERS
+1. [PMID 23226729] (0.327) Altered expression levels of IDH2 are involved in the development of colon cancer.
+2. [PMID 34289383] (0.331) Lysine acetylation restricts mutant IDH2 activity to optimize transformation in AML cells.
+3. [PMID 32329690] (0.356) Targeting IDH Mutations in AML: Wielding the Double-edged Sword of Differentiation.
+4. [PMID 26819452] (0.380) Molecular Pathways: Isocitrate Dehydrogenase Mutations in Cancer.
+5. [PMID 37462435] (0.383) IDH2 mutations in acute myeloid leukemia.
+
+CITATIONS
+Cited 4 of 5 retrieved papers
+Cited but not retrieved: none

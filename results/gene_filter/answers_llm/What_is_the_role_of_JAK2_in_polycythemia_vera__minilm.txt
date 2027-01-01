@@ -1,0 +1,17 @@
+Question: What is the role of JAK2 in polycythemia vera
+Model: minilm
+Gene filter: JAK2
+
+ANSWER
+The JAK2 V617F mutation is a key factor in polycythemia vera (PV), as it has been identified in most PV patients [PMID 15863514, 16420986]. This mutation leads to the constitutive activation of the JAK-STAT signaling pathway, causing autonomous cell growth in a cytokine-independent manner [PMID 19489438]. The JAK2 V617F mutation also increases the phosphorylation activity of JAK2, promoting spontaneous cellular growth and inducing erythrocytosis [PMID 16420986]. Furthermore, the JAK2 kinase inhibitor CP-690,550 suppresses the growth of human PV cells carrying the JAK2V617F mutation [PMID 18482053].
+
+PAPERS
+1. [PMID 15863514] (0.257) Identification of an acquired JAK2 mutation in polycythemia vera.
+2. [PMID 18482053] (0.275) The JAK kinase inhibitor CP-690,550 suppresses the growth of human polycythemia vera cells carrying the JAK2V617F mutation.
+3. [PMID 19489438] (0.276) [Myeloproliferative diseases caused by JAK2 mutation].
+4. [PMID 16420986] (0.281) [Acquired mutation of JAK2 tyrosine kinase and polycythaemia vera].
+5. [PMID 19327411] (0.287) The polycythemia vera-associated Jak2 V617F mutant induces tumorigenesis in nude mice.
+
+CITATIONS
+Cited 4 of 5 retrieved papers
+Cited but not retrieved: none

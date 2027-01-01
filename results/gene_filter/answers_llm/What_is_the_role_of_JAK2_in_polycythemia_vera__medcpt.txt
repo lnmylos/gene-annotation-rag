@@ -1,0 +1,17 @@
+Question: What is the role of JAK2 in polycythemia vera
+Model: medcpt
+Gene filter: JAK2
+
+ANSWER
+The JAK2 V617F mutation plays a significant role in polycythemia vera (PV), as it is found in almost all patients with PV and approximately 50% of patients with essential thrombocythemia (ET) and primary myelofibrosis [PMID 21082983, 17919086]. This mutation confers constitutive activation and affects downstream signaling pathways, contributing to the clonal expansion of myeloid cells characteristic of these disorders [PMID 17919086]. The mutation is sufficient for the development of PV, but its role in ET and primary myelofibrosis is still being studied [PMID 17919086, 19074061]. The proportion of homozygous-mutant precursors is associated with more extreme blood counts at diagnosis in polycythemia vera, suggesting a causal role for homozygosity in polycythemia vera pathogenesis [PMID 23633544].
+
+PAPERS
+1. [PMID 21082983] (0.344) JAK2 V617F and beyond: role of genetics and aberrant signaling in the pathogenesis of myeloproliferative neoplasms.
+2. [PMID 17919086] (0.347) A role for JAK2 mutations in myeloproliferative diseases.
+3. [PMID 19074061] (0.358) The JAK2V617F mutation in polycythemia vera and other myeloproliferative disorders: one mutation for three diseases?
+4. [PMID 23633544] (0.359) Clonal analyses reveal associations of JAK2V617F homozygosity with hematologic features, age and gender in polycythemia vera and essential thrombocythemia.
+5. [PMID 23633193] (0.359) JAK2 mutation-related disease and thrombosis.
+
+CITATIONS
+Cited 4 of 5 retrieved papers
+Cited but not retrieved: none

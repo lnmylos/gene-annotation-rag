@@ -1,0 +1,17 @@
+Question: Studies using single-cell RNA-seq in TET2-mutant hematopoiesis
+Model: medcpt
+Gene filter: TET2
+
+ANSWER
+The abstracts provided suggest that TET2 mutations are frequently found in various types of hematological malignancies, including myeloid, T- and B-cell malignancies [PMID 28440315]. These mutations are associated with increased mutational burden, particularly at genomic sites that gained 5-hydroxymethylcytosine, where TET2 normally binds [PMID 28440315]. Additionally, the order in which JAK2 and TET2 mutations are acquired influences clinical features, the response to targeted therapy, the biology of stem and progenitor cells, and clonal evolution in patients with myeloproliferative neoplasms [PMID 25671252]. However, the abstracts do not provide specific information on studies using single-cell RNA-seq in TET2-mutant hematopoiesis.
+
+PAPERS
+1. [PMID 28440315] (0.338) Tet2 loss leads to hypermutagenicity in haematopoietic stem/progenitor cells.
+2. [PMID 25671252] (0.363) Effect of mutation order on myeloproliferative neoplasms.
+3. [PMID 19474426] (0.365) Mutation in TET2 in myeloid cancers.
+4. [PMID 21723200] (0.368) Tet2 loss leads to increased hematopoietic stem cell self-renewal and myeloid transformation.
+5. [PMID 21723201] (0.368) TET2 inactivation results in pleiotropic hematopoietic abnormalities in mouse and is a recurrent event during human lymphomagenesis.
+
+CITATIONS
+Cited 2 of 5 retrieved papers
+Cited but not retrieved: none

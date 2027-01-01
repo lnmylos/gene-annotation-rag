@@ -1,0 +1,17 @@
+Question: What is the role of DNMT3A in acute myeloid leukemia
+Model: minilm
+Gene filter: DNMT3A
+
+ANSWER
+The role of DNMT3A in acute myeloid leukemia (AML) is significant as it is associated with epigenetic modifications in the disease. DNMT3A mutations are frequently found in AML, with the R882 codon being a mutational hotspot [PMID 24283755]. These mutations can disrupt the normal function of DNMT3A, leading to abnormalities in epigenetic modification [PMID 24283755]. The mutations are also associated with poor prognosis in AML patients, particularly in those with intermediate risk [PMID 25172541, PMID 21967546]. Further research is needed to elucidate the exact molecular mechanism and function of DNMT3A mutations in leukemogenesis [PMID 24283755].
+
+PAPERS
+1. [PMID 39097288] (0.172) [Research progress on DNMT3A gene expression in Acute myeloid leukemia].
+2. [PMID 24283755] (0.198) Acute myeloid leukemia with DNMT3A mutations.
+3. [PMID 29024628] (0.217) Biologico-clinical significance of DNMT3A variants expression in acute myeloid leukemia.
+4. [PMID 25172541] (0.218) Prognostic significance of DNMT3A mutations in patients with acute myeloid leukemia.
+5. [PMID 21967546] (0.220) Prognostic impact of DNMT3A mutations in patients with intermediate cytogenetic risk profile acute myeloid leukemia.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

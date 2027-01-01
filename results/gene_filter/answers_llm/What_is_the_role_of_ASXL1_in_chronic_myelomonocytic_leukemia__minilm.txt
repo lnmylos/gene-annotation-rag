@@ -1,0 +1,17 @@
+Question: What is the role of ASXL1 in chronic myelomonocytic leukemia
+Model: minilm
+Gene filter: ASXL1
+
+ANSWER
+The ASXL1 gene is frequently mutated in various myeloid malignancies, including chronic myelomonocytic leukemia (CMML) [PMID 22436456, 28027687]. These mutations are generally associated with poor prognosis and signs of aggressiveness [PMID 22436456, 28027687]. In acute myeloid leukemia (AML) with myelodysplasia-related changes and normal karyotype, ASXL1 mutations are more prevalent in AML-MRC compared to AML-NOS, and are associated with older age, a previous history of myelodysplastic syndrome (MDS) or myelodysplastic/myeloproliferative neoplasms (MDS/MPN), leukocytosis, presence of micromegakaryocytes in bone marrow, lower number of blasts in bone marrow, myelomonocytic/monocytic morphological features and normal karyotype [PMID 32216059]. In CMML and low- or intermediate-risk myelodysplastic syndromes, ASXL1 mutations correlate with shorter survival and a higher risk of leukemic transformation [PMID 28027687]. Therefore, the role of ASXL1 in CMML appears to be associated with poor prognosis.
+
+PAPERS
+1. [PMID 22436456] (0.198) Mutations in ASXL1 are associated with poor prognosis across the spectrum of malignant myeloid diseases.
+2. [PMID 32216059] (0.225) ASXL1 mutation as a surrogate marker in acute myeloid leukemia with myelodysplasia-related changes and normal karyotype.
+3. [PMID 28027687] (0.228) ASXL1 mutations in myeloid neoplasms: pathogenetic considerations, impact on clinical outcomes and survival.
+4. [PMID 20408841] (0.238) Spectrum of molecular defects in juvenile myelomonocytic leukaemia includes ASXL1 mutations.
+5. [PMID 22058207] (0.242) Acquired mutations in ASXL1 in acute myeloid leukemia: prevalence and prognostic value.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

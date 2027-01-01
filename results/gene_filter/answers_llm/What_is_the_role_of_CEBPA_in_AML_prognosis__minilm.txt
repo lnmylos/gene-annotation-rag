@@ -1,0 +1,17 @@
+Question: What is the role of CEBPA in AML prognosis
+Model: minilm
+Gene filter: CEBPA
+
+ANSWER
+Based on the provided abstracts, CEBPA mutations in AML are associated with a favorable prognosis. However, the role of CEBPA in AML prognosis is not solely determined by the presence of a single CEBPA mutation. Instead, the prognostic significance varies depending on whether it is a single or double CEBPA mutation. Double CEBPA mutations are associated with a decisively favorable overall and disease-free survival [PMID 19277035]. On the other hand, the clinical outcome of patients with single CEBPA mutations is not different from CEBPA wild-type patients [PMID 19277035]. In-frame bZIP CEBPA mutations, which meet both WHO-HAEM5 and ICC criteria, are associated with a more homogenous group of AML patients with favorable outcomes [PMID 37690321]. The study also indicates that the ICC identifies a more favorable prognostic group of CEBPA-mutated AML patients compared to WHO-HAEM5. Therefore, the role of CEBPA in AML prognosis is influenced by the type and number of CEBPA mutations.
+
+PAPERS
+1. [PMID 19277035] (0.262) Heterogeneity within AML with CEBPA mutations; only CEBPA double mutations, but not single CEBPA mutations are associated with favourable prognosis.
+2. [PMID 37690321] (0.342) AML with CEBPA mutations: A comparison of ICC and WHO-HAEM5 criteria in patients with 20% or more blasts.
+3. [PMID 25214041] (0.345) Long-term follow-up of cytogenetically normal CEBPA-mutated AML.
+4. [PMID 35314954] (0.378) Companion gene mutations and their clinical significance in AML with double or single mutant CEBPA.
+5. [PMID 34288448] (0.379) Laboratory evaluation and prognostication among adults and children with CEBPA-mutant acute myeloid leukemia.
+
+CITATIONS
+Cited 2 of 5 retrieved papers
+Cited but not retrieved: none

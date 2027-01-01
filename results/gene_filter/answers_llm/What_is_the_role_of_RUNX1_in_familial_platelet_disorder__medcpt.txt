@@ -1,0 +1,17 @@
+Question: What is the role of RUNX1 in familial platelet disorder
+Model: medcpt
+Gene filter: RUNX1
+
+ANSWER
+RUNX1 is associated with familial platelet disorder, as germline mutations in RUNX1 cause this disorder [PMID 28181366]. The disorder is characterized by thrombocytopenia, platelet functional defects, and a predisposition to leukemia [PMID 33560381]. RUNX1 is rapidly degraded through the ubiquitin-proteasome pathway, and inhibition of its degradation may normalize RUNX1 levels and potentially improve platelet function and prevent leukemia [PMID 33560381]. Additionally, RUNX1 is involved in hematological malignancies, including myelodysplastic syndrome, myeloproliferative disease, and acute myeloid leukemia [PMID 28299663].
+
+PAPERS
+1. [PMID 28179279] (0.325) Role of RUNX1 in hematological malignancies.
+2. [PMID 33560381] (0.328) Restoring RUNX1 deficiency in RUNX1 familial platelet disorder by inhibiting its degradation.
+3. [PMID 28181366] (0.330) Molecular phenotype and bleeding risks of an inherited platelet disorder in a family with a RUNX1 frameshift mutation.
+4. [PMID 28299663] (0.332) RUNX1 and CBFβ Mutations and Activities of Their Wild-Type Alleles in AML.
+5. [PMID 24100448] (0.332) Enrichment of FLI1 and RUNX1 mutations in families with excessive bleeding and platelet dense granule secretion defects.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

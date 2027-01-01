@@ -1,0 +1,17 @@
+Question: What is the role of IDH1 in glioma
+Model: minilm
+Gene filter: IDH1
+
+ANSWER
+The IDH1 mutation is associated with a better prognosis in glioma patients [PMID 23840696, PMID 29115585]. Specifically, IDH1 mutation reduces the malignant progression of glioma by causing a less aggressive phenotype of glioma stem cells [PMID 29115585]. Additionally, wild-type IDH1 affects cell migration by modulating the PI3K/AKT/mTOR pathway in primary glioblastoma cells [PMID 32705169]. However, the abstracts do not provide information on the role of IDH1 in the progression of glioma to higher grades or the mechanism by which IDH1 mutation contributes to a better prognosis.
+
+PAPERS
+1. [PMID 23840696] (0.222) Mutation analysis of IDH1 in paired gliomas revealed IDH1 mutation was not associated with malignant progression but predicted longer survival.
+2. [PMID 19765000] (0.229) Analysis of IDH1 and IDH2 mutations in Japanese glioma patients.
+3. [PMID 25678837] (0.242) New developments in the pathogenesis and therapeutic targeting of the IDH1 mutation in glioma.
+4. [PMID 29115585] (0.251) IDH1 mutation diminishes aggressive phenotype in glioma stem cells.
+5. [PMID 32705169] (0.252) Wild‑type IDH1 affects cell migration by modulating the PI3K/AKT/mTOR pathway in primary glioblastoma cells.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

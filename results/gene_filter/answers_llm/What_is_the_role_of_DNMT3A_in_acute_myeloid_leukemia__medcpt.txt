@@ -1,0 +1,17 @@
+Question: What is the role of DNMT3A in acute myeloid leukemia
+Model: medcpt
+Gene filter: DNMT3A
+
+ANSWER
+DNMT3A is a de novo DNA methyltransferase that plays a critical role in acute myeloid leukemia (AML). Mutations in the DNMT3A gene are frequent early events during cancer development, particularly in AML, and are often associated with poor prognosis [PMID 28003281, PMID 33838631]. These mutations are found in both de novo and secondary AML, with a higher frequency in secondary AML [PMID 21993668]. The mutations are predominantly found in the methyltransferase domain, and unlike de novo AML, most mutations do not affect arginine on position 882 [PMID 21993668]. Understanding the impact of these mutations on DNMT3A functioning may be useful for the development of novel approaches for early diagnostics and personalized cancer therapy [PMID 33838631]. However, the specific pathogenic mechanisms of DNMT3A mutations in AML are not yet clear [PMID 39097288].
+
+PAPERS
+1. [PMID 28003281] (0.350) DNMT3A in Leukemia.
+2. [PMID 33838631] (0.366) AML-Associated Mutations in DNA Methyltransferase DNMT3A.
+3. [PMID 25693834] (0.366) DNMT3A in haematological malignancies.
+4. [PMID 21993668] (0.370) Frequency, onset and clinical impact of somatic DNMT3A mutations in therapy-related and secondary acute myeloid leukemia.
+5. [PMID 39097288] (0.373) [Research progress on DNMT3A gene expression in Acute myeloid leukemia].
+
+CITATIONS
+Cited 4 of 5 retrieved papers
+Cited but not retrieved: none

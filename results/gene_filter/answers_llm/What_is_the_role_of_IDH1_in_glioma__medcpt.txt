@@ -1,0 +1,17 @@
+Question: What is the role of IDH1 in glioma
+Model: medcpt
+Gene filter: IDH1
+
+ANSWER
+IDH1 mutations are prevalent in various types of gliomas, including astrocytomas, oligodendrogliomas, oligoastrocytomas, and secondary glioblastomas, but are seldom found in primary glioblastomas [PMID 23877318]. These mutations target a key hallmark of cancer by deregulating cellular metabolism in glioma [PMID 23877318]. The mutated IDH1 enzyme produces 2-hydroxyglutarate, which may contribute to tumorigenesis [PMID 23877318]. IDH1 mutations are associated with a favorable prognosis and may serve as prognostic factors [PMID 23877318, PMID 20615753]. Elucidating the pathogenesis of IDH mutations could potentially lead to a new molecular classification system and novel therapies for gliomas [PMID 23877318].
+
+PAPERS
+1. [PMID 23877318] (0.353) IDH1/2 mutations target a key hallmark of cancer by deregulating cellular metabolism in glioma.
+2. [PMID 23512379] (0.357) What do we know about IDH1/2 mutations so far, and how do we use it?
+3. [PMID 23581583] (0.358) Isocitrate dehydrogenase 1: what it means to the neurosurgeon: a review.
+4. [PMID 20615753] (0.360) Isocitrate dehydrogenase-1 mutations: a fundamentally new understanding of diffuse glioma?
+5. [PMID 30194083] (0.360) Bridging Cancer Biology with the Clinic: Comprehending and Exploiting IDH Gene Mutations in Gliomas.
+
+CITATIONS
+Cited 2 of 5 retrieved papers
+Cited but not retrieved: none

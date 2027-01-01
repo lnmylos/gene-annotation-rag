@@ -1,0 +1,17 @@
+Question: Studies using single-cell RNA-seq in TET2-mutant hematopoiesis
+Model: minilm
+Gene filter: TET2
+
+ANSWER
+Studies using single-cell RNA-seq in TET2-mutant hematopoiesis can provide insights into the mechanisms of TET2 loss in clonal hematopoiesis (CH) and its associated pathogenesis [PMID 38431463]. TET2 is a member of the TET-dioxygenase family that plays a critical role in transcription, cell lineage fate, proliferation, and survival in hematopoietic stem and progenitor cells (HSPCs) [PMID 38431463]. TET2 mutations are common in myeloid and lymphoid malignancies and also accumulate with age in otherwise healthy subjects with clonal hematopoiesis [PMID 24220273]. Acquired mutations in TET2 are common in myelodysplastic syndromes (MDS), a group of neoplastic hematopoietic disorders [PMID 19483684]. However, the abstracts do not provide specific information on studies using single-cell RNA-seq in TET2-mutant hematopoiesis.
+
+PAPERS
+1. [PMID 38431463] (0.368) TET2 mutation as prototypic clonal hematopoiesis lesion.
+2. [PMID 24220273] (0.389) The Ten-Eleven Translocation-2 (TET2) gene in hematopoiesis and hematopoietic diseases.
+3. [PMID 19483684] (0.401) Acquired mutations in TET2 are common in myelodysplastic syndromes.
+4. [PMID 23001125] (0.408) Recurrent somatic TET2 mutations in normal elderly individuals with clonal hematopoiesis.
+5. [PMID 24723429] (0.421) TET2 deficiency inhibits mesoderm and hematopoietic differentiation in human embryonic stem cells.
+
+CITATIONS
+Cited 3 of 5 retrieved papers
+Cited but not retrieved: none

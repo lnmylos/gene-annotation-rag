@@ -1,0 +1,17 @@
+Question: What is the role of ASXL1 in chronic myelomonocytic leukemia
+Model: medcpt
+Gene filter: ASXL1
+
+ANSWER
+In chronic myelomonocytic leukemia (CML), ASXL1 mutations are associated with poor prognosis. [PMID 36307398] This is supported by findings in other myeloid malignancies such as myelodysplastic syndromes (MDS) and acute myeloid leukemia (AML), where ASXL1 mutations are also linked to poor outcomes. [PMID 22436456, PMID 37062051] The role of ASXL1 in the pathogenesis of CML is not explicitly stated in the provided abstracts, but its frequent mutation in various myeloid malignancies suggests a potential role in disease development. [PMID 23009937, PMID 28027687, PMID 37062051] However, more research is needed to fully understand the impact of ASXL1 mutations on the pathogenesis and clinical outcomes of CML. [PMID 28027687]
+
+PAPERS
+1. [PMID 36307398] (0.366) Prognostic impact of ASXL1 mutations in chronic phase chronic myeloid leukemia.
+2. [PMID 23009937] (0.367) Role of TET2 and ASXL1 mutations in the pathogenesis of myeloproliferative neoplasms.
+3. [PMID 22436456] (0.371) Mutations in ASXL1 are associated with poor prognosis across the spectrum of malignant myeloid diseases.
+4. [PMID 28027687] (0.374) ASXL1 mutations in myeloid neoplasms: pathogenetic considerations, impact on clinical outcomes and survival.
+5. [PMID 37062051] (0.374) Epigenetic regulation by ASXL1 in myeloid malignancies.
+
+CITATIONS
+Cited 5 of 5 retrieved papers
+Cited but not retrieved: none

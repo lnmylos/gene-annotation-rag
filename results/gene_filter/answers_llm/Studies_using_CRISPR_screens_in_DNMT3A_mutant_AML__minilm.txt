@@ -1,0 +1,17 @@
+Question: Studies using CRISPR screens in DNMT3A-mutant AML
+Model: minilm
+Gene filter: DNMT3A
+
+ANSWER
+The provided abstracts do not directly address CRISPR screens in DNMT3A-mutant Acute Myeloid Leukemia (AML). However, they provide information about the role of DNMT3A in various contexts, including non-small cell lung cancer [PMID 38951697] and embryonic stem cells [PMID 25822089]. The abstracts also mention the high mutation rate of the DNMT3A gene in AML [PMID 39097288], and its potential impact on prognosis in childhood B-ALL [PMID 36934225]. While there is no direct evidence of CRISPR screens in DNMT3A-mutant AML, the information about DNMT3A's role and mutation rate in AML could be useful for designing such screens in future research.
+
+PAPERS
+1. [PMID 38951697] (0.340) KDM1A, a potent and selective target, for the treatment of DNMT3A-deficient non-small cell lung cancer.
+2. [PMID 25822089] (0.354) Targeted disruption of DNMT1, DNMT3A and DNMT3B in human embryonic stem cells.
+3. [PMID 39097288] (0.401) [Research progress on DNMT3A gene expression in Acute myeloid leukemia].
+4. [PMID 30185810] (0.403) The DNMT3A R882H mutation does not cause dominant negative effects in purified mixed DNMT3A/R882H complexes.
+5. [PMID 36934225] (0.403) DNMT3A low-expression is correlated to poor prognosis in childhood B-ALL and confers resistance to daunorubicin on leukemic cells.
+
+CITATIONS
+Cited 4 of 5 retrieved papers
+Cited but not retrieved: none
