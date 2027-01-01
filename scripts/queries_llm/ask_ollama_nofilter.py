@@ -1,9 +1,12 @@
+"""Query to retrieve the papers and script to ask Ollama a question.
+Simple Query without filters"""
+
 import os
 import re
 import sys
 from pathlib import Path
 
-os.environ.setdefault("HF_HUB_OFFLINE", "1")  # before importing transformers.
+os.environ.setdefault("HF_HUB_OFFLINE", "1")  # before importing transformers
 
 from dotenv import load_dotenv
 import ollama
@@ -15,11 +18,13 @@ from transformers import AutoModel, AutoTokenizer
 BASE_DIR = Path(__file__).resolve().parents[2]
 load_dotenv(BASE_DIR / ".env")
 
-ENCODER = "ncbi/MedCPT-Query-Encoder"  # questions use the QUERY encoder
+ENCODER = "ncbi/MedCPT-Query-Encoder"  # questions use the "QUERY encoder"
+# MEDCPT have two encoders, to embed the info and to make questions
 LLM = "mistral"
 
 TABLE = "analytics.embeddings_medcpt"
 
+# Query to select the papers
 SQL = f"""
 WITH top AS (
     SELECT pubmed_id, embedding <=> %s AS dist
@@ -27,7 +32,11 @@ WITH top AS (
     ORDER BY embedding <=> %s
     LIMIT %s
 )
-SELECT t.pubmed_id, p.title, p.abstract, t.dist
+SELECT
+    t.pubmed_id,
+    p.title,
+    p.abstract,
+    t.dist
 FROM top t
 JOIN LATERAL (
     SELECT title, abstract
@@ -38,7 +47,8 @@ JOIN LATERAL (
 ORDER BY t.dist
 """
 
-PROMPT = """You are helping a researcher. Answer the question using ONLY the abstracts below.
+PROMPT = """You are helping a researcher.
+Answer the question using ONLY the abstracts below.
 - Cite the source after each statement, like [PMID 12345678].
 - Only cite PMIDs from the abstracts below.
 - If the abstracts do not answer the question, say so.
@@ -65,15 +75,20 @@ def search(conn, question, k=5):
 
 
 def build_prompt(question, hits):
-    context = "\n\n".join(f"[PMID {pmid}] {title}\n{abstract}"
-                          for pmid, title, abstract, dist in hits)
+    context = "\n\n".join(
+        f"[PMID {pmid}] {title}\n{abstract}" for pmid, title, abstract, dist in hits
+    )
     return PROMPT.format(question=question, context=context)
 
 
 def generate(prompt):
     answer = ""
-    for part in ollama.generate(model=LLM, prompt=prompt, stream=True,
-                                options={"temperature": 0, "num_ctx": 8192}):
+    for part in ollama.generate(
+        model=LLM,
+        prompt=prompt,
+        stream=True,
+        options={"temperature": 0, "num_ctx": 8192},
+    ):
         print(part["response"], end="", flush=True)
         answer += part["response"]
     print()
@@ -89,12 +104,18 @@ def check_citations(answer, hits):
 
 
 def main():
-    question = " ".join(sys.argv[1:]) or "What is the role of TET2 in myelodysplastic syndromes?"
+    question = (
+        " ".join(sys.argv[1:])
+        or "What is the role of TET2 in myelodysplastic syndromes?"
+    )
 
-    with psycopg.connect(host="localhost", port=5432,
+    with psycopg.connect(
+        host="localhost",
+        port=5432,
         dbname=os.environ["POSTGRES_DB"],
         user=os.environ["POSTGRES_USER"],
-        password=os.environ["POSTGRES_PASSWORD"],) as conn:
+        password=os.environ["POSTGRES_PASSWORD"],
+    ) as conn:
         register_vector(conn)
         hits = search(conn, question)
 

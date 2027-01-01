@@ -109,11 +109,11 @@ The repository is organized as follow:
 
 ```text
 gene-annotation-rag/
-├── docker-compose.yml          # Postgres 16 + pgvector, Adminer
+├── docker-compose.yml          # Postgres 16 + pgvector
 ├── requirements.txt
 ├── db/
 │   ├── init/                   # SQL run on first start (enables pgvector)
-│   └── some_checks/            # sanity-check queries
+│   └── some_checks/            # some check queries
 ├── dbt_genes_rag/              # dbt project: raw -> int__* -> analytics__*
 │   ├── models/
 │   └── tests/generic/          # custom min_word_count test
@@ -135,7 +135,7 @@ gene-annotation-rag/
 │       ├── plot_precision.py           # precision top 10 by model (violin)
 │       ├── build_precision_dumbbell.py # correct papers per question and model
 │       └── build_overlap_venn.py       # papers shared by the two models
-└── results/                    # generated output (git-ignored), see results/README.md
+└── results/                            # generated output
 ```
 
 ## Setup
@@ -161,8 +161,8 @@ The input files should go in `data/` (git-ignored): `gene_timeline.csv`,
 python scripts/ingest/extract_abstracts.py
 python scripts/ingest/loading_data_pg.py
 cd dbt_genes_rag && dbt deps && dbt run && dbt test && cd ..
-python scripts/embeddings/embeddings_mini.py
-python scripts/embeddings/embeddings_medcpt.py # it can takes up to two weeks on very small machines
+nohup python scripts/embeddings/embeddings_mini.py > minicpt.log 2>&1 &
+nohup python scripts/embeddings/embeddings_medcpt.py > medcpt.log 2>&1 &
 
 # one question
 python scripts/queries_llm/ask_ollama_gene.py TET2 "What is the role of TET2 in myelodysplastic syndromes?"

@@ -1,3 +1,5 @@
+"""Simple query to retrieve papers"""
+
 import os
 from pathlib import Path
 import pandas as pd
@@ -29,14 +31,19 @@ def load_encoder(model_name):
 
     def encode(text):
         with torch.no_grad():
-            enc = tok([text], truncation=True, padding=True, max_length=64, return_tensors="pt")
+            enc = tok(
+                [text],
+                truncation=True,
+                padding=True,
+                max_length=64,
+                return_tensors="pt",
+            )
             return model(**enc).last_hidden_state[:, 0, :][0].numpy()
 
     return encode
 
 
 def search(conn, table, vector, n):
-    # `table` comes from the MODELS dict above, never from user input
     return conn.execute(
         f"""
         WITH top AS (
@@ -81,12 +88,13 @@ def main():
     vector = load_encoder(model_name)(question)
     for pmid, title, abstract, dist in search(conn, table, vector, n):
         print(f"\n[PMID {pmid}] ({dist:.3f}) {title}")
-        rows += [{'pmid':pmid, 'dist':dist, 'title':title}]
+        rows += [{"pmid": pmid, "dist": dist, "title": title}]
 
         if with_abstract:
             print(abstract)
     df = pd.DataFrame(rows)
     df.to_csv(f"""{question}_{model_name[:3]}.csv""")
+
 
 if __name__ == "__main__":
     main()

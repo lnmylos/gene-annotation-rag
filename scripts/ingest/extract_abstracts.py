@@ -9,18 +9,19 @@ import sqlite3
 import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
-
+from dotenv import load_dotenv
 import pandas as pd
 import requests
 
+load_dotenv()
 BASE_DIR = Path(__file__).resolve().parents[2]
-INPUT_FILE = BASE_DIR / "data" /  "selected_gene2pubmed.csv"
+INPUT_FILE = BASE_DIR / "data" / "selected_gene2pubmed.csv"
 OUTPUT_DB = BASE_DIR / "data" / "abstracts.sqlite"
 EFETCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-TOOL = "gene-annotation-timeline" #referencing previous project
+TOOL = "gene-annotation-timeline"  # referencing previous project
 
 EMAIL = os.environ.get("EMAIL")
-API_KEY = os.environ.get("APY_KEY")
+API_KEY = os.environ.get("API_KEY")
 
 BATCH_SIZE = 200
 # NCBI limit: 3 requests/s without an API key, 10 with one.
@@ -40,7 +41,12 @@ def request_batch(session, pmids):
     POST one efetch request, retrying temporary failures with exponential backoff.
     Returns: the parsed XML root
     """
-    data = {"db": "pubmed", "id": ",".join(pmids), "retmode": "xml", "tool": TOOL}
+    data = {
+        "db": "pubmed",
+        "id": ",".join(pmids),
+        "retmode": "xml",
+        "tool": TOOL,
+    }
     if EMAIL:
         data["email"] = EMAIL
     if API_KEY:
@@ -103,16 +109,14 @@ def parse_abstracts(root):
 def open_db(path):
     """Open the output SQLite database, creating the table on the first run."""
     conn = sqlite3.connect(path)
-    conn.execute(
-        """
+    conn.execute("""
         CREATE TABLE IF NOT EXISTS abstracts (
             pubmed_id  INTEGER PRIMARY KEY,
             abstract   TEXT,
             status     TEXT NOT NULL,  -- ok | no_abstract | not_returned
             fetched_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
         )
-        """
-    )
+        """)
     return conn
 
 

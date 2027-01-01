@@ -1,6 +1,5 @@
 """Ask a question about one gene: filter papers by gene symbol, rank them with
 MedCPT, and let Mistral answer from the top abstracts.
-
     python ask_ollama_gene.py TET2 "What is the role of TET2 in myelodysplastic syndromes?"
     python ask_ollama_gene.py TET2 "..." --no-llm    # only show the papers
 """
@@ -43,7 +42,8 @@ ORDER BY dist
 LIMIT %(k)s;
 """
 
-PROMPT = """You are helping a researcher. Answer the question using ONLY the abstracts below.
+PROMPT = """You are helping a researcher.
+Answer the question using ONLY the abstracts below.
 - Every sentence must end with the PMID of the abstract it comes from, like [PMID 12345678].
 - Only cite PMIDs from the abstracts below.
 - Focus on the disease or method in the question. If a number refers to another disease, do not use it.
@@ -71,15 +71,20 @@ def search(conn, question, gene, k=5):
 
 
 def build_prompt(question, hits):
-    context = "\n\n".join(f"[PMID {pmid}] {title}\n{abstract}"
-                          for pmid, title, abstract, dist in hits)
+    context = "\n\n".join(
+        f"[PMID {pmid}] {title}\n{abstract}" for pmid, title, abstract, dist in hits
+    )
     return PROMPT.format(question=question, context=context)
 
 
 def generate(prompt):
     answer = ""
-    for part in ollama.generate(model=LLM, prompt=prompt, stream=True,
-                                options={"temperature": 0, "num_ctx": 8192}):
+    for part in ollama.generate(
+        model=LLM,
+        prompt=prompt,
+        stream=True,
+        options={"temperature": 0, "num_ctx": 8192},
+    ):
         print(part["response"], end="", flush=True)
         answer += part["response"]
     print()
@@ -107,10 +112,13 @@ def main():
     args = parse_args()
     gene = args.gene.upper()
 
-    with psycopg.connect(host="localhost", port=5432,
-                         dbname=os.environ["POSTGRES_DB"],
-                         user=os.environ["POSTGRES_USER"],
-                         password=os.environ["POSTGRES_PASSWORD"]) as conn:
+    with psycopg.connect(
+        host="localhost",
+        port=5432,
+        dbname=os.environ["POSTGRES_DB"],
+        user=os.environ["POSTGRES_USER"],
+        password=os.environ["POSTGRES_PASSWORD"],
+    ) as conn:
         register_vector(conn)
         hits = search(conn, args.question, gene, args.k)
 
